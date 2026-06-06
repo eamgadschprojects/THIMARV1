@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "480388611638",
+    "firebase_url": "https://hydroponic-monitor-20c27-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "hydroponic-monitor-20c27",
+    "storage_bucket": "hydroponic-monitor-20c27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480388611638:android:538539ebdf1bdf56f9e297",
+        "android_client_info": {
+          "package_name": "com.thimar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwDHahDvpucp3mpFEhClSCP73qxafpoVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

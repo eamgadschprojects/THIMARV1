@@ -1,0 +1,51 @@
+export const DEMO_DATA = {
+  user: { name: 'Rashid', greeting: 'Good morning' },
+  ph: 6.2,
+  tds: 1540,
+  temperature: 24.5,
+  waterFull: true,
+  pumps: [
+    { id: 'pump1', name: 'Pump 1', role: 'pH Down',    status: 'normal',  state: 'Idle'    },
+    { id: 'pump2', name: 'Pump 2', role: 'Nutrient A', status: 'normal',  state: 'Idle'    },
+    { id: 'pump3', name: 'Pump 3', role: 'Top-up',     status: 'warning', state: 'Priming' },
+  ],
+  events: [
+    {
+      id: 'e1',
+      type: 'pH',
+      title: 'pH Auto-Correction',
+      detail: 'pH drifted to 6.8. Pump 1 dispensed 2 ml pH Down.',
+      resolved: true,
+      timestamp: new Date(Date.now() - 2 * 60 * 60 * 1000).toISOString(),
+    },
+    {
+      id: 'e2',
+      type: 'TDS',
+      title: 'Nutrient Top-Up',
+      detail: 'TDS dropped to 1,310 ppm. Pump 2 added Nutrient A concentrate.',
+      resolved: true,
+      timestamp: new Date(Date.now() - 5 * 60 * 60 * 1000).toISOString(),
+    },
+    {
+      id: 'e3',
+      type: 'Water Level',
+      title: 'Water Level Low',
+      detail: 'Float sensor reports LOW. Reservoir needs refilling.',
+      resolved: false,
+      timestamp: new Date(Date.now() - 12 * 60 * 60 * 1000).toISOString(),
+    },
+  ],
+  sensors: [
+    { id: 'ph',    name: 'pH Sensor',      model: 'DFRobot Gravity V2',      reading: '6.2',   state: 'Online',            signal: 3, calib: '12 days ago', tone: 'green' },
+    { id: 'tds',   name: 'TDS Sensor',     model: 'Gravity Analog TDS',       reading: '1,540', state: 'Online',            signal: 3, calib: '8 days ago',  tone: 'blue'  },
+    { id: 'float',       name: 'Float Sensor',  model: 'Reservoir Level Switch', reading: 'Full',    state: 'Needs Calibration', signal: 2, calib: 'Never',        tone: 'amber'  },
+    { id: 'temperature', name: 'Temp Sensor',   model: 'DS18B20 Digital Probe',  reading: '24.5 °C', state: 'Online',            signal: 3, calib: '3 days ago',   tone: 'purple' },
+  ],
+  chat: [
+    { role: 'bot',  text: '👋 Hey Rashid! Your pH is sitting at 6.2 — right in the sweet spot for Thai Chili 🌶️' },
+    { role: 'bot',  text: 'TDS is 1,540 ppm and all dosing pumps are idle. System is healthy!' },
+    { role: 'user', text: 'What is the ideal pH for Thai Chili?' },
+    { role: 'bot',  text: 'For Thai Chili, ideal hydroponic pH is 5.5–6.5. You\'re currently at 6.2, which is perfect 🎯' },
+    { role: 'bot',  text: 'Keep night temperatures above 18 °C and maintain TDS between 1,400–1,750 ppm for best yields.' },
+  ],
+};
